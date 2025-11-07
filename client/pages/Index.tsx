@@ -71,8 +71,8 @@ function MiniForecast() {
         <polyline fill="none" stroke="#22c55e" strokeWidth="2.5" points={points} />
       </svg>
       <div className="mt-2 grid grid-cols-7 text-[10px] text-muted-foreground">
-        {"SMTWTFS".split("").map((d) => (
-          <div key={d} className="text-center">{d}</div>
+        {["S","M","T","W","T","F","S"].map((d, idx) => (
+          <div key={`${d}-${idx}`} className="text-center">{d}</div>
         ))}
       </div>
     </div>
