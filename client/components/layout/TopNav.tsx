@@ -17,7 +17,7 @@ export function TopNav() {
       <div className="container mx-auto px-4 py-3 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2">
           <div className="h-8 w-8 rounded bg-gradient-to-br from-emerald-500 to-lime-500 shadow-inner" />
-          <span className="text-lg font-semibold tracking-tight">Smart AgroChain</span>
+          <span className="text-[18px] leading-7 font-semibold tracking-[-0.45px]">Agritech<br /></span>
         </Link>
         <nav className="hidden md:flex items-center gap-1">
           {links.map((l) => (
@@ -26,7 +26,7 @@ export function TopNav() {
               to={l.to}
               className={({ isActive }) =>
                 cn(
-                  "px-3 py-2 rounded-md text-sm font-medium transition-colors",
+                  "px-3 py-2 rounded-[10px] text-sm font-medium transition-colors",
                   "hover:text-primary hover:bg-primary/10",
                   isActive ? "text-primary bg-primary/10" : "text-muted-foreground"
                 )
@@ -37,7 +37,7 @@ export function TopNav() {
           ))}
         </nav>
         <div className="flex items-center gap-3">
-          <button className="hidden sm:inline-flex px-3 py-1.5 text-xs rounded-md bg-gradient-to-r from-emerald-500/90 to-lime-500/90 text-white shadow-sm hover:from-emerald-500 hover:to-lime-500 transition-colors">
+          <button className="hidden sm:inline-flex px-3 py-1.5 text-xs rounded-[10px] bg-gradient-to-r from-emerald-500/90 to-lime-500/90 text-white shadow-sm hover:from-emerald-500 hover:to-lime-500 transition-colors">
             Connect Farm
           </button>
           <button aria-label="Profile" className="p-1.5 rounded-full hover:bg-muted/60 transition-colors">
@@ -53,7 +53,7 @@ export function TopNav() {
               to={l.to}
               className={({ isActive }) =>
                 cn(
-                  "px-3 py-1.5 rounded-md text-xs whitespace-nowrap",
+                  "px-3 py-1.5 rounded-[10px] text-xs whitespace-nowrap",
                   "hover:text-primary hover:bg-primary/10",
                   isActive ? "text-primary bg-primary/10" : "text-muted-foreground"
                 )
