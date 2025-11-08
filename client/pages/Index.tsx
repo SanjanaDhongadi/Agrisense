@@ -424,10 +424,9 @@ function Sidebar() {
     { label: "Drones", icon: Activity, to: "/drones" },
     { label: "Marketplace", icon: Video, to: "/marketplace" },
     { label: "Insurance", icon: Activity, to: "/insurance" },
-    { label: "Climate Ledger", icon: Sprout, to: "/climate-ledger" },
   ];
   return (
-    <aside className="hidden lg:flex flex-col gap-2 w-60 shrink-0 pr-2">
+    <aside className="hidden lg:flex flex-col gap-[476px] w-60 shrink-0 pr-2">
       {items.map((it) => (
         <Link
           key={it.label}
@@ -479,7 +478,6 @@ export default function Index() {
 
           {/* Primary grid - Drone Feed and AI Recommendations */}
           <section className="grid grid-cols-1 xl:grid-cols-3 gap-4">
-            <div className="h-auto font-medium">Drone Multispectral Imaging</div>
             <div className="xl:col-span-2">
               <DroneFeed />
             </div>
