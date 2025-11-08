@@ -260,8 +260,7 @@ function DroneFeed() {
     <div className="relative mt-5 h-[381px] flex flex-col shadow-[1px_1px_3px_0_rgba(0,0,0,1)] border border-[#4A90E2]">
       <img
         loading="lazy"
-        src="https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8"
-        srcSet="https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=100 100w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=200 200w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=400 400w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=800 800w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=1200 1200w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=1600 1600w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=2000 2000w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8"
+        src="https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27"
         className="-mt-px w-full h-full object-cover"
         alt="Drone field overview"
       />
@@ -476,8 +475,11 @@ export default function Index() {
             <YieldRiskKPI risk="Moderate" />
           </section>
 
+          <div className="backdrop-blur bg-white/60 border rounded-xl p-4 absolute left-[536px] top-[682px]" style={{ borderColor: "rgb(218, 226, 222)" }} />
+
           {/* Primary grid - Drone Feed and AI Recommendations */}
           <section className="grid grid-cols-1 xl:grid-cols-3 gap-4">
+            <div className="h-auto font-medium">Drone Multispectral Imaging</div>
             <div className="xl:col-span-2">
               <DroneFeed />
             </div>
