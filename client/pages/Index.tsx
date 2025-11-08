@@ -257,14 +257,14 @@ function LiveFieldAnalysis() {
 
 function DroneFeed() {
   return (
-    <div className="relative glass rounded-xl overflow-hidden">
-      <div className="absolute left-3 top-3 z-10 text-xs px-2 py-1 rounded bg-red-500 text-white shadow">LIVE</div>
-      <div className="aspect-video w-full bg-grid scanning-grid" />
-      <div className="absolute inset-0 pointer-events-none mix-blend-overlay bg-gradient-to-t from-black/40 via-transparent to-black/20" />
-      <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
-        <div className="px-2 py-1 rounded bg-black/60 text-white backdrop-blur">Drone A · 120m · 4K</div>
-        <div className="px-2 py-1 rounded bg-black/60 text-white backdrop-blur">Coverage: 62%</div>
-      </div>
+    <div className="relative mt-5 h-[381px] flex flex-col shadow-[1px_1px_3px_0_rgba(0,0,0,1)] border border-[#4A90E2]">
+      <img
+        loading="lazy"
+        src="https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8"
+        srcSet="https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=100 100w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=200 200w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=400 400w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=800 800w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=1200 1200w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=1600 1600w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8?width=2000 2000w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fa4fa341531f74d2f936387bc8b5700c8"
+        className="-mt-px w-full h-full object-cover"
+        alt="Drone field overview"
+      />
     </div>
   );
 }
