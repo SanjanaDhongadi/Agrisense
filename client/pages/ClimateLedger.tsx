@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Globe2 } from "lucide-react";
+import { Globe2, Sprout } from "lucide-react";
 
 function useAnimatedNumber(target: number, duration = 1000) {
   const [value, setValue] = useState(0);
@@ -40,6 +40,23 @@ export default function ClimateLedger() {
         <div className="glass p-4 rounded-xl">
           <div className="text-sm text-muted-foreground">Ongoing Smart Contracts</div>
           <div className="text-3xl font-semibold mt-1">{contracts}</div>
+        </div>
+      </section>
+
+      {/* Carbon Credit Meter */}
+      <section className="glass rounded-xl p-4">
+        <div className="flex items-center justify-between mb-4">
+          <h3 className="font-medium">Carbon Credit Meter</h3>
+          <Sprout className="h-5 w-5 text-primary" />
+        </div>
+        <div className="space-y-3">
+          <div className="h-4 w-full rounded-full bg-muted overflow-hidden">
+            <div className="h-full bg-gradient-to-r from-emerald-500 to-lime-500 rounded-full" style={{ width: "72%" }} />
+          </div>
+          <div className="flex items-center justify-between text-sm">
+            <span className="text-muted-foreground">This month: 72% of target reached</span>
+            <span className="font-semibold">1,240 / 1,720 kg CO₂</span>
+          </div>
         </div>
       </section>
 

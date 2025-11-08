@@ -10,6 +10,8 @@ import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
 import ClimateLedger from "./pages/ClimateLedger";
 import Placeholder from "./pages/Placeholder";
+import Marketplace from "./pages/Marketplace";
+import Insurance from "./pages/Insurance";
 import { TopNav } from "@/components/layout/TopNav";
 import { Footer } from "@/components/layout/Footer";
 
@@ -25,8 +27,8 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/drones" element={<Placeholder title="Drones" />} />
-          <Route path="/marketplace" element={<Placeholder title="Marketplace" />} />
-          <Route path="/insurance" element={<Placeholder title="Insurance" />} />
+          <Route path="/marketplace" element={<Marketplace />} />
+          <Route path="/insurance" element={<Insurance />} />
           <Route path="/climate-ledger" element={<ClimateLedger />} />
           <Route path="/settings" element={<Placeholder title="Settings" />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
