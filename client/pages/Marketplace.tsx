@@ -1,5 +1,6 @@
 import { BadgeCheck, QrCode, Video } from "lucide-react";
 import { Link } from "react-router-dom";
+import { Video, BadgeCheck, QrCode } from "lucide-react";
 
 export default function Marketplace() {
   const items = [
@@ -48,4 +49,3 @@ export default function Marketplace() {
     </div>
   );
 }
-

@@ -1,6 +1,7 @@
 import { Activity, Blocks } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
+import { Blocks, Activity } from "lucide-react";
 
 function useAnimatedNumber(target: number, duration = 1000) {
   const [value, setValue] = useState(0);
@@ -96,4 +97,3 @@ export default function Insurance() {
     </div>
   );
 }
-

@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Globe2, Sprout } from "lucide-react";
+import { useEffect, useState } from "react";
 
 function useAnimatedNumber(target: number, duration = 1000) {
   const [value, setValue] = useState(0);
