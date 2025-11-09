@@ -1,7 +1,6 @@
 import { Link, NavLink } from "react-router-dom";
 import { UserCircle2 } from "lucide-react";
 import { cn } from "@/lib/utils";
-import { Link, NavLink } from "react-router-dom";
 
 const links = [
   { label: "Dashboard", to: "/" },
