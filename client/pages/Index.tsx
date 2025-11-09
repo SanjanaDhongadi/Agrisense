@@ -461,6 +461,17 @@ export default function Index() {
             </div>
           </section>
 
+          <div className="flex flex-col relative mt-5 pb-7">
+            <div className="font-medium">Drone Multispectral Imagery</div>
+            <img
+              loading="lazy"
+              srcSet="https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=100 100w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=200 200w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=400 400w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=800 800w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=1200 1200w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=1600 1600w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=2000 2000w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27"
+              src="https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27"
+              style={{ aspectRatio: 2.91 as any, objectFit: "cover", objectPosition: "center" }}
+              className="w-full mt-5 min-w-5 min-h-5 overflow-hidden"
+            />
+          </div>
+
           {/* Live Field Analysis */}
           <section>
             <LiveFieldAnalysis />
