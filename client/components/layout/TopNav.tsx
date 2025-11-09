@@ -4,11 +4,8 @@ import { cn } from "@/lib/utils";
 
 const links = [
   { label: "Dashboard", to: "/" },
-  { label: "Drones", to: "/drones" },
-  { label: "Marketplace", to: "/marketplace" },
-  { label: "Insurance", to: "/insurance" },
-  { label: "Climate Ledger", to: "/climate-ledger" },
-  { label: "Settings", to: "/settings" },
+  { label: "AgriKisan Union", to: "/insurance" },
+  { label: "Risk Assessment", to: "/climate-ledger" },
 ];
 
 export function TopNav() {
