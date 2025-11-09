@@ -46,7 +46,7 @@ function useAnimatedNumber(target: number, duration = 1000) {
   return value;
 }
 
-function Ring({ value, label, colorFrom = "#34d399", colorTo = "#84cc16" }: { value: number; label: string; colorFrom?: string; colorTo?: string }) {
+function Ring({ value, label, center, colorFrom = "#34d399", colorTo = "#84cc16" }: { value: number; label: string; center?: React.ReactNode; colorFrom?: string; colorTo?: string }) {
   const v = Math.max(0, Math.min(100, value));
   return (
     <div className="flex flex-col items-center justify-center p-3 rounded-xl glass">
@@ -57,7 +57,7 @@ function Ring({ value, label, colorFrom = "#34d399", colorTo = "#84cc16" }: { va
         }}
       >
         <div className="absolute inset-2 rounded-full bg-background grid place-items-center shadow-inner">
-          <span className="text-xl font-semibold">{v}%</span>
+          <span className="text-xl font-semibold">{center ?? `${v}%`}</span>
         </div>
       </div>
       <span className="mt-2 text-xs text-muted-foreground">{label}</span>
@@ -216,9 +216,9 @@ function LiveFieldAnalysis() {
       
       {/* Sensor Readings */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
-        <Ring value={86} label="pH" />
+        <Ring value={42} label="NDVI" center={<p>0.42</p>} />
         <Ring value={64} label="Moisture" />
-        <Ring value={72} label="Nitrogen" />
+        <Ring value={72} label="Overall Crop Health" />
       </div>
       
       {/* Heatmap */}
@@ -259,7 +259,7 @@ function DroneFeed() {
   return (
     <div className="relative glass rounded-xl overflow-hidden">
       <div className="absolute left-3 top-3 z-10 text-xs px-2 py-1 rounded bg-red-500 text-white shadow">LIVE</div>
-      <div className="aspect-video w-full bg-grid scanning-grid" />
+      <div className="aspect-video w-full" />
       <div className="absolute inset-0 pointer-events-none mix-blend-overlay bg-gradient-to-t from-black/40 via-transparent to-black/20" />
       <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
         <div className="px-2 py-1 rounded bg-black/60 text-white backdrop-blur">Drone A · 120m · 4K</div>
@@ -417,10 +417,8 @@ function DigitalTwin() {
 function Sidebar() {
   const items = [
     { label: "Dashboard", icon: LayoutDashboard, to: "/" },
-    { label: "Drones", icon: Activity, to: "/drones" },
-    { label: "Marketplace", icon: Video, to: "/marketplace" },
-    { label: "Insurance", icon: Activity, to: "/insurance" },
-    { label: "Climate Ledger", icon: Sprout, to: "/climate-ledger" },
+    { label: "AgriKisan Union", icon: Activity, to: "/insurance" },
+    { label: "Risk Assessment", icon: Sprout, to: "/climate-ledger" },
   ];
   return (
     <aside className="hidden lg:flex flex-col gap-2 w-60 shrink-0 pr-2">
@@ -439,30 +437,12 @@ function Sidebar() {
 }
 
 export default function Index() {
-  const [showScan, setShowScan] = useState(true);
-  const alerts = useAnimatedNumber(5);
+  const alerts = useAnimatedNumber(3);
   const farmHealth = useAnimatedNumber(85);
-
-  useEffect(() => {
-    const t = setTimeout(() => setShowScan(false), 1200);
-    return () => clearTimeout(t);
-  }, []);
 
   return (
     <div className="container mx-auto px-4 py-6">
-      {showScan && (
-        <div className="fixed inset-0 z-50 bg-background/70 backdrop-blur-md grid place-items-center">
-          <div className="relative w-64 h-64 rounded-xl overflow-hidden border border-emerald-500/40">
-            <div className="absolute inset-0 scanning-grid" />
-            <div className="absolute inset-0 border-2 border-emerald-500/50 rounded-xl" />
-            <div className="absolute inset-4 border border-emerald-500/30 rounded-lg" />
-            <div className="absolute top-2 left-2 text-xs text-emerald-500">Drone scan...</div>
-          </div>
-        </div>
-      )}
-
       <div className="flex gap-4">
-        <Sidebar />
         <main className="flex-1 space-y-4">
           {/* New Focused KPI cards */}
           <section className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
