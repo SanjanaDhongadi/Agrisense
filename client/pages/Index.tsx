@@ -72,7 +72,7 @@ function AlertKPI({ count }: { count: number }) {
       <div className="flex items-center justify-between">
         <div>
           <div className="text-sm text-muted-foreground">Alerts Needing Attention</div>
-          <div className="text-3xl font-semibold mt-1 text-red-500">{count}</div>
+          <div className="text-3xl font-semibold mt-1 text-red-500"><p>{count}</p></div>
           <div className="text-xs text-muted-foreground mt-1">High priority issues</div>
         </div>
         <AlertTriangle className="h-8 w-8 text-red-500/50" />
@@ -465,9 +465,8 @@ export default function Index() {
             <div className="font-medium">Drone Multispectral Imagery</div>
             <img
               loading="lazy"
-              srcSet="https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=100 100w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=200 200w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=400 400w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=800 800w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=1200 1200w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=1600 1600w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=2000 2000w, https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27"
-              src="https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27"
-              style={{ aspectRatio: 2.91 as any, objectFit: "cover", objectPosition: "center" }}
+              src="https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27?width=1600"
+              style={{ aspectRatio: "2.91 / 1", objectFit: "cover", objectPosition: "center" }}
               className="w-full mt-5 min-w-5 min-h-5 overflow-hidden"
             />
           </div>
