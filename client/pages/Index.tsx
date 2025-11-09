@@ -14,7 +14,6 @@ import {
   Zap,
 } from "lucide-react";
 import { Link, NavLink } from "react-router-dom";
-import { useEffect, useMemo, useState } from "react";
 import { cn } from "@/lib/utils";
 import {
   Dialog,
@@ -282,7 +281,8 @@ function DigitalTwin() {
   const [showHeatmap, setShowHeatmap] = useState(true);
 
   // Simulated problem areas based on heatmap data
-  const problemAreas = useMemo(() => [
+  type Area = { id: string; x: number; y: number; issue: string; severity: "critical" | "warning" | "info"; details: string; location: string; };
+  const problemAreas = useMemo<Area[]>(() => [
     { id: "area-1", x: 25, y: 30, issue: "Pest Infestation Detected", severity: "critical" as const, details: "Aphid infestation detected in this section. Immediate treatment recommended.", location: "Field B, Sector 3" },
     { id: "area-2", x: 65, y: 45, issue: "Critical Low Nitrogen", severity: "critical" as const, details: "Nitrogen levels below 40%. Fertilizer application required within 48 hours.", location: "Field C, Sector 1" },
     { id: "area-3", x: 45, y: 70, issue: "Low Moisture Level", severity: "warning" as const, details: "Soil moisture at 35%. Consider irrigation scheduling.", location: "Field A, Sector 4" },
@@ -304,14 +304,8 @@ function DigitalTwin() {
           <iframe
             title="Farmland Terrain"
             frameBorder="0"
-            allowFullScreen
-            mozAllowFullScreen={true}
-            webkitAllowFullScreen={true}
             allow="autoplay; fullscreen; xr-spatial-tracking"
-            xr-spatial-tracking
-            execution-while-out-of-viewport
-            execution-while-not-rendered
-            web-share
+            allowFullScreen
             src="https://sketchfab.com/models/a0e013d5035c44e39cbe04dbd872d9a2/embed"
             style={{
               width: '100%',
