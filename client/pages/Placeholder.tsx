@@ -1,7 +1,5 @@
 import { Link } from "react-router-dom";
 
-import { Link } from "react-router-dom";
-
 export default function Placeholder({ title }: { title: string }) {
   return (
     <div className="container mx-auto px-4 py-12">
