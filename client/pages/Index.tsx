@@ -257,14 +257,13 @@ function LiveFieldAnalysis() {
 
 function DroneFeed() {
   return (
-    <div className="relative glass rounded-xl overflow-hidden">
-      <div className="absolute left-3 top-3 z-10 text-xs px-2 py-1 rounded bg-red-500 text-white shadow">LIVE</div>
-      <div className="aspect-video w-full bg-grid scanning-grid" />
-      <div className="absolute inset-0 pointer-events-none mix-blend-overlay bg-gradient-to-t from-black/40 via-transparent to-black/20" />
-      <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
-        <div className="px-2 py-1 rounded bg-black/60 text-white backdrop-blur">Drone A · 120m · 4K</div>
-        <div className="px-2 py-1 rounded bg-black/60 text-white backdrop-blur">Coverage: 62%</div>
-      </div>
+    <div className="relative mt-5 h-[381px] flex flex-col shadow-[1px_1px_3px_0_rgba(0,0,0,1)] border border-[#4A90E2]">
+      <img
+        loading="lazy"
+        src="https://cdn.builder.io/api/v1/image/assets%2F598eaaa8e55b45c5a94a7f824f43a2a4%2Fe957fb80ccbe413591df18fe2642dd27"
+        className="-mt-px w-full h-full object-cover"
+        alt="Drone field overview"
+      />
     </div>
   );
 }
@@ -425,10 +424,9 @@ function Sidebar() {
     { label: "Drones", icon: Activity, to: "/drones" },
     { label: "Marketplace", icon: Video, to: "/marketplace" },
     { label: "Insurance", icon: Activity, to: "/insurance" },
-    { label: "Climate Ledger", icon: Sprout, to: "/climate-ledger" },
   ];
   return (
-    <aside className="hidden lg:flex flex-col gap-2 w-60 shrink-0 pr-2">
+    <aside className="hidden lg:flex flex-col gap-[476px] w-60 shrink-0 pr-2">
       {items.map((it) => (
         <Link
           key={it.label}
@@ -475,6 +473,8 @@ export default function Index() {
             <FarmHealthKPI score={farmHealth} />
             <YieldRiskKPI risk="Moderate" />
           </section>
+
+          <div className="backdrop-blur bg-white/60 border rounded-xl p-4 absolute left-[536px] top-[682px]" style={{ borderColor: "rgb(218, 226, 222)" }} />
 
           {/* Primary grid - Drone Feed and AI Recommendations */}
           <section className="grid grid-cols-1 xl:grid-cols-3 gap-4">
