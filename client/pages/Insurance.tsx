@@ -20,11 +20,41 @@ function useAnimatedNumber(target: number, duration = 1000) {
 
 export default function Insurance() {
   const items = [
-    { id: "0x9f...21", action: "Payout Executed", amount: 1.2, ts: "2m", status: "completed" },
-    { id: "0x7a...b3", action: "Premium Received", amount: 0.3, ts: "1h", status: "completed" },
-    { id: "0x4c...dd", action: "Claim Created", amount: 0.9, ts: "3h", status: "pending" },
-    { id: "0x2a...ff", action: "Policy Renewed", amount: 2.1, ts: "1d", status: "completed" },
-    { id: "0x1b...cc", action: "Claim Under Review", amount: 0.0, ts: "2d", status: "pending" },
+    {
+      id: "0x9f...21",
+      action: "Payout Executed",
+      amount: 1.2,
+      ts: "2m",
+      status: "completed",
+    },
+    {
+      id: "0x7a...b3",
+      action: "Premium Received",
+      amount: 0.3,
+      ts: "1h",
+      status: "completed",
+    },
+    {
+      id: "0x4c...dd",
+      action: "Claim Created",
+      amount: 0.9,
+      ts: "3h",
+      status: "pending",
+    },
+    {
+      id: "0x2a...ff",
+      action: "Policy Renewed",
+      amount: 2.1,
+      ts: "1d",
+      status: "completed",
+    },
+    {
+      id: "0x1b...cc",
+      action: "Claim Under Review",
+      amount: 0.0,
+      ts: "2d",
+      status: "pending",
+    },
   ];
 
   const totalPayouts = useAnimatedNumber(15.8);
@@ -35,19 +65,27 @@ export default function Insurance() {
       <div className="flex items-center justify-between">
         <div>
           <h1 className="text-2xl font-semibold">Blockchain Insurance</h1>
-          <p className="text-sm text-muted-foreground mt-1">Manage your crop insurance policies and claims</p>
+          <p className="text-sm text-muted-foreground mt-1">
+            Manage your crop insurance policies and claims
+          </p>
         </div>
-        <Link to="/" className="text-sm text-primary hover:underline">← Back to Dashboard</Link>
+        <Link to="/" className="text-sm text-primary hover:underline">
+          ← Back to Dashboard
+        </Link>
       </div>
 
       {/* Stats */}
       <section className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div className="glass p-4 rounded-xl">
           <div className="flex items-center justify-between mb-2">
-            <div className="text-sm text-muted-foreground">Total Payouts (ETH)</div>
+            <div className="text-sm text-muted-foreground">
+              Total Payouts (ETH)
+            </div>
             <Blocks className="h-5 w-5 text-primary" />
           </div>
-          <div className="text-3xl font-semibold">{totalPayouts.toFixed(1)}</div>
+          <div className="text-3xl font-semibold">
+            {totalPayouts.toFixed(1)}
+          </div>
           <div className="text-xs text-muted-foreground mt-1">This month</div>
         </div>
         <div className="glass p-4 rounded-xl">
@@ -56,7 +94,9 @@ export default function Insurance() {
             <Activity className="h-5 w-5 text-primary" />
           </div>
           <div className="text-3xl font-semibold">{activePolicies}</div>
-          <div className="text-xs text-muted-foreground mt-1">Coverage active</div>
+          <div className="text-xs text-muted-foreground mt-1">
+            Coverage active
+          </div>
         </div>
       </section>
 
@@ -75,15 +115,21 @@ export default function Insurance() {
               <div className="flex items-center gap-3">
                 <div
                   className={`h-2 w-2 rounded-full ${
-                    it.status === "completed" ? "bg-emerald-500" : "bg-yellow-500 animate-pulse"
+                    it.status === "completed"
+                      ? "bg-emerald-500"
+                      : "bg-yellow-500 animate-pulse"
                   }`}
                 />
                 <div>
                   <div className="flex items-center gap-2">
                     <span className="font-medium text-sm">{it.action}</span>
-                    <span className="text-xs text-muted-foreground">{it.id}</span>
+                    <span className="text-xs text-muted-foreground">
+                      {it.id}
+                    </span>
                   </div>
-                  <div className="text-xs text-muted-foreground mt-0.5">{it.ts} ago</div>
+                  <div className="text-xs text-muted-foreground mt-0.5">
+                    {it.ts} ago
+                  </div>
                 </div>
               </div>
               <span className="tabular-nums font-medium">
